@@ -9,7 +9,7 @@ Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Motion · Lucide · Zu
     ./scripts-build-spa.sh  # презентационная сборка одним артефактом в spa-dist/ (маршруты на #хеше)
 
 ## Структура
-- src/data/products.ts — позиции-заглушки каталога и размерная сетка
+- src/data/products.ts — 12 форм выпуска 001 из бренд-бука и размерная сетка (замеров пока нет)
 - src/views/* — представления страниц (общие для Next и SPA)
 - src/app/* — маршруты Next.js, метаданные, sitemap, robots, JSON-LD
 - src/components/* — шапка, подвал, знаки бренда, карточки, анимации
