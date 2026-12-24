@@ -71,7 +71,7 @@ export const useCart = create<CartState>()(
       clear: () => set({ lines: [] }),
       showToast: (toast) => set({ toast }),
     }),
-    { name: "ifl-opis-v1", storage: createJSONStorage(() => safeStorage), partialize: (s) => ({ lines: s.lines }) },
+    { name: "ifl-opis-v2", storage: createJSONStorage(() => safeStorage), partialize: (s) => ({ lines: s.lines }) },
   ),
 );
 

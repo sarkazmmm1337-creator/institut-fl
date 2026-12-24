@@ -131,8 +131,8 @@ export function ProductView({ slug }: { slug: string }) {
         <aside className="md:col-span-5">
           <div className="md:sticky md:top-20">
             <div className="label text-mute">{p.code}</div>
-            <h1 className="h-display swap-host mt-2 text-[22px] md:text-[26px]"><F t={p.name} at={3} /></h1>
-            <div className="mt-1 text-[14px] text-mute">{p.type}</div>
+            <h1 className="h-display swap-host mt-2 text-[22px] md:text-[26px]"><F t={p.name} /></h1>
+            <div className="mt-1 text-[14px] text-mute">{p.type}, {p.color.toLowerCase()}</div>
             <div className="mt-3 text-[15px]">{rub(p.price)}</div>
 
             <div className="mt-6 flex items-center justify-between">
@@ -168,8 +168,8 @@ export function ProductView({ slug }: { slug: string }) {
             <div className="mt-6">
               <Accordion
                 items={[
-                  ["Описание", "Текст описания изделия: идея, силуэт, ключевые детали."],
-                  ["Состав и уход", "Материал, состав, рекомендации по уходу."],
+                  ["Описание", p.about],
+                  ["Материал и детали", `${p.specs} Тираж ${p.run} шт.`],
                   ["Доставка и возврат", "Доставка по России 2–6 дней. Возврат в течение 14 дней."],
                 ]}
               />
